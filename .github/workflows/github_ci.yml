@@ -2,7 +2,7 @@ name: Github CI
 
 on:
   push:
-    branches: [master]
+    branches: [master, armdpi]
   pull_request:
     branches: [master]
 
